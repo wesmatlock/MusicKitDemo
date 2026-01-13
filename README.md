@@ -2,7 +2,7 @@
 
 A sample iOS app demonstrating how to build a real Apple Music player using MusicKit and SwiftUI.
 
-**Blog Post:** [MusicKit in SwiftUI — Building a Real Apple Music Player](https://medium.com/@wesleymatlock/a-wild-traditional-victorious-and-tired-year-afb328543f5c)
+**Blog Post:** [MusicKit in SwiftUI — Building a Real Apple Music Player](https://medium.com/@wesleymatlock/musickit-in-swiftui-building-a-real-apple-music-player-without-losing-your-mind-5e70a7f1ce88)
 
 ## Features
 
